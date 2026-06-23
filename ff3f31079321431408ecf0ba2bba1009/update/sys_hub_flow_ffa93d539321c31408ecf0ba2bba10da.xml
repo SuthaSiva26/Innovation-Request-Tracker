@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>labelCacheCleanUpExecuted=true</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Innovation request process flow</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>irt_flow</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Record Producer Record","reference":"x_2073422_innova_0_record_producer","reference_display":"Record Producer","type":"reference","base_type":"reference","parent_table_name":null,"column_name":null,"choices":[{"label":null,"value":null,"order":0}],"usedInstances":{"3595aae6-3c5f-4a68-ab09-d8e09331297a":["record"]},"attributes":{"":""}}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>IRT Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 13:58:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ffa93d539321c31408ecf0ba2bba10da</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>IRT Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Innovation Request Tracker" source="x_2073422_innova_0">ff3f31079321431408ecf0ba2bba1009</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Innovation Request Tracker">ff3f31079321431408ecf0ba2bba1009</sys_scope>
+        <sys_update_name>sys_hub_flow_ffa93d539321c31408ecf0ba2bba10da</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 14:29:13</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>99b0ca939361c31408ecf0ba2bba1025</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=ffa93d539321c31408ecf0ba2bba10da"/>
+    <sys_variable_value action="delete_multiple" query="document_key=ffa93d539321c31408ecf0ba2bba10da"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=ffa93d539321c31408ecf0ba2bba10da"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=ffa93d539321c31408ecf0ba2bba10da^sys_idNOT IN84b93d539321c31408ecf0ba2bba10dc"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>ffa93d539321c31408ecf0ba2bba10da</id>
+        <name>IRT Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 13:58:23</sys_created_on>
+        <sys_id>84b93d539321c31408ecf0ba2bba10dc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 13:58:23</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=84b93d539321c31408ecf0ba2bba10dc"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=ffa93d539321c31408ecf0ba2bba10da^sys_idNOT IN29e97dd39321c31408ecf0ba2bba10b2,79e97dd39321c31408ecf0ba2bba10e0"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="IRT Flow">ffa93d539321c31408ecf0ba2bba10da</model>
+        <model_id>ffa93d539321c31408ecf0ba2bba10da</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_ffa93d539321c31408ecf0ba2bba10da</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 13:59:19</sys_created_on>
+        <sys_id>29e97dd39321c31408ecf0ba2bba10b2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Innovation Request Tracker">ff3f31079321431408ecf0ba2bba1009</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 13:59:19</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=29e97dd39321c31408ecf0ba2bba10b2"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="IRT Flow">ffa93d539321c31408ecf0ba2bba10da</model>
+        <model_id>ffa93d539321c31408ecf0ba2bba10da</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_ffa93d539321c31408ecf0ba2bba10da</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 13:59:20</sys_created_on>
+        <sys_id>79e97dd39321c31408ecf0ba2bba10e0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Innovation Request Tracker">ff3f31079321431408ecf0ba2bba1009</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 13:59:20</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=79e97dd39321c31408ecf0ba2bba10e0"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=ffa93d539321c31408ecf0ba2bba10da"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ffa93d539321c31408ecf0ba2bba10da"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=ffa93d539321c31408ecf0ba2bba10da^sys_idNOT IN69e9f1d79369431408ecf0ba2bba1099"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="IRT Flow">ffa93d539321c31408ecf0ba2bba10da</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 13:59:19</sys_created_on>
+        <sys_id>69e9f1d79369431408ecf0ba2bba1099</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 14:00:21</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/91ZW2/iOBT+K1GediVGygVK6dssdLSVup1dyuw+VN3ISWywxtiM46Rlq/73tXMhN4dCgVHbJ8Tx7Tufz/mO7dw9mQT4kJgX5pjREAvMqNkzMRWQU0Bm6xWUTUHRFMm2JaAhEIyvzQsESAR7JuJsOYPLFQECboyMh5CbF7Zl9cwEkBjerqOrUE4mp6BgWZvWzLtI27+Xf8l/IY7kbOu/a8ZggUnIITUv7u575gpwOYtQazxt8F5j+j1bot4Zq4XPzgAIIbAC13Ydx7Kc877tn7m+7YQugD6So3RcaMAKDS3Kdt0crhqqRMBHAWkIww1LbTI5BOFXSkrDQjqX+bQEjxH+T67ct9RkHCIoPQxg1rr56+XsZWY0AQLcCh4HIuawIIfhAEYZNyFEICZiXLVlHb6uUn/TIQL4pBjNSLykNxkt5maCYrOkJY4kCLhSrirscnEVJbcL9jAtQH7BNKUld5KwAJDNPyAEx34sFJwn8wFQEXmCeSAMvQrnF6aaWPHCQkgm5XrSjudzyD1MV7GIzOeeGa2jMQFRVKKWdHk/YrVo5kM+2ksdzrxV4wKOV+JzIHBShPZzr8wZHlM5wNtsaztzUiI3lF/jSOK7e5JkwB9xtnefbMlNQV7uESoiaRpTg1EjiLlkTRgyWoxiMSMFqSIMXS3BPHdLTkxgICohhr5F1X9/4CjCdF5xpgtL2qENhqyriDKmDsNwf0xRaW9J0vCnIS5HUBbbRsiHyLGGSldsy/WRbQ2tAUCha1mBU1GWNrxO3KIRQjWFKYwnUZfjaEuZJtsCp7k7uUNWNc12yoKknkIFMc86iTsImn0kaM5zW2ndvaR2E9GZeVIP7G2uNRS6yLnXSjQIEyBHhIWP+yvujmKLCHuQsn640CLG4ZyzmIZNhVNLGFj+1nqcRmJ9EHzfjqLsYfySb/Ovb01uy00pAh3Q9UmE1kW2P4J9aEl9daW0+oPRyA+Ag9DwbAgduyG0JTAt2o8lsC9ETKILuS6x1eZAokudPWT2AIAtyd0b4OFim8e0Vmqztvcqqg8LSD0JnntEyWZLW+cEh7BoO650tJZOSrE4vnyg81EwsIfDYChvf1I+UB/6wO47AzAanrnng4Z8tMBtAy40XFUF5Toz/ZTboAyTFFuHsHzLmt7AzfB9pUgEhVB19ODDRzocZOtV6r7aaCNVN8YNtUnGVdnRuIWyiqfPD6c6jDCxaB1DJJLfpL2GRB1ybxj9pEF3wusolbejXYjrQPbWDk2NiErqm3CCOyrsnw9GyNVrHxrptK+E1w384xyidoyipDMedaepXXM60UpD5/HnFWnZiLDquWjLwe1YpNhHJ8U5HSnuwYfFIo07L+avAfuui2d6VjpaBWUUegxpawBGRv7+C0PDXxtiASXbRF4Y5MqGgnHCIpVdBFolVJqN/EB2suqo9qRJyoQZssHgP4WW05TIRtyc+oUBhkMwGLgdV4RR84VBB/EFDz5Owdw7uhJdsG6tmvvN25xTWzcruVgPph0r4lG91pfFw7zWFsaXvD685G17H9GgeI/FbJa/njeKV8qRl6Z9LTnz757bFLBT/5rfIB49xxq6fceRxyvKEuBZHoeBnMZbcRbGQcppQw6naQfjz7LDoeoYoACMHNjxCd2yKupYcNXwR2goqypgOsy4yRpKlrZpYEbzLhJ4/p6+mh+aEQgTuaNexnTEYp66PL0cf51OvH8+z8a/X0696eXtbHo1nl1OXpkxOWtfMCQqQPId1eXR/f8nhDYpbCIAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=ffa93d539321c31408ecf0ba2bba10da^sys_idNOT INf84afd5393ed831408ecf0ba2bba1081"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Set State to In review and assign to Beth Anglin</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="IRT Flow">ffa93d539321c31408ecf0ba2bba10da</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 14:00:55</sys_created_on>
+        <sys_id>f84afd5393ed831408ecf0ba2bba1081</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Innovation Request Tracker">ff3f31079321431408ecf0ba2bba1009</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 14:29:03</sys_updated_on>
+        <ui_id>3595aae6-3c5f-4a68-ab09-d8e09331297a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy24aMRT9FeQ1QvMgU2CXBkWqlCZVEmUTUsvYd4Il45l6PCQU8e+9fvAQTSMiZdFUZYHwfc051+cM9ysiBRmRJBNJOkwLnqd5niVJNuin0yKfppnIGQCQLtFsDli5YKqFBs/+BwYayyxM2iTJhdTUwELC03fWNPJRg6C2CqnVhAjZ1IotJ2Q0IZ/Bzjqn+lFJPSHdSRjmM/1C9Pssy9mwhHQ4SJMEMeA352yQFEXhyy2bqlDeLBvaNmB82B2kOHLMGjlESHf/ABU+k0oY0GR0/9AlNTN4XRYMGa0OUsfet2JTUFh6LkGJ5gUB2GXtzhbmuAsLNAgixC9i821Mdu5isjLCgUL4XQLPFrQAxFMy1UCXzJkWzFZmSUbWtBgwwMSVVsttxUxqi2OJq31u5E8EkBaJ/7jqEpAmh1CxPdJ4XSFcjpllNzif29bEUj6rJEdSfkECStYqe7YfCwVXtZWVDi3+3mJ3pdq5vgzrIdsBG1VhBK+VCqgdW4c/kCtvZtXT9QbkudR+M5GoqjhT2xOz1shpax2cFQEFc5xD56yupX6ktakW0jcjlHkPlSigV6rqCZ/ptNtj3OHu4W5Z7xzjYx++Y0Y6El9xDDavu050Zwr1vqOCO6Q/WockEIsUqN+CXwH1snDN3MjanuKjFhCBr7vx9dKHV+WW7tRlgKNE9l4vq9UZqsCi/9Iebw3uyq5fsO6bHXAEpI0DrjeYDjFGB4iKt/5CpDiQ/zhmOl/G+9p/L+n3/4v+Lxb99OQ1hfHhTlB7M3fCf6ZZ8invZxmVWlcLRhMahOeoi5Yj+t9cEJTa+bYreJspjoC8McWtl8LLFDb/DIexi/3ezmVIRFecvJsrBh/JFZHGh7fFn8zw8AvvGGrJYgoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f84afd5393ed831408ecf0ba2bba1081"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=ffa93d539321c31408ecf0ba2bba10da"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=ffa93d539321c31408ecf0ba2bba10da"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=ffa93d539321c31408ecf0ba2bba10da"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=ffa93d539321c31408ecf0ba2bba10da"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_ffa93d539321c31408ecf0ba2bba10da</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 13:59:20</sys_created_on>
+        <sys_id>a1e97dd39321c31408ecf0ba2bba10db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Innovation Request Tracker" source="x_2073422_innova_0">ff3f31079321431408ecf0ba2bba1009</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Innovation Request Tracker">ff3f31079321431408ecf0ba2bba1009</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 13:59:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_ffa93d539321c31408ecf0ba2bba10da</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 13:59:20</sys_created_on>
+        <sys_id>f9e97dd39321c31408ecf0ba2bba10e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Innovation Request Tracker" source="x_2073422_innova_0">ff3f31079321431408ecf0ba2bba1009</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Innovation Request Tracker">ff3f31079321431408ecf0ba2bba1009</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 13:59:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_ffa93d539321c31408ecf0ba2bba10da"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_ffa93d539321c31408ecf0ba2bba10da"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=ffa93d539321c31408ecf0ba2bba10da"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=ffa93d539321c31408ecf0ba2bba10da"/>
+</record_update>
